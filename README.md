@@ -67,4 +67,4 @@ Este projeto foi desenvolvido seguindo o ciclo TDD:
 - REFACTOR: melhorar o código sem quebrar os testes.
 
 
-![alt text](image.png)
+
